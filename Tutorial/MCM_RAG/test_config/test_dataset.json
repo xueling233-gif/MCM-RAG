@@ -1,0 +1,42 @@
+[
+  {
+    "question": "在海面信号反射模型中，粗糙海面和平滑海面的首次反射功率分别是多少？它们之间的倍数关系是什么？",
+    "ground_truth": "粗糙海面的首次反射功率为 0.4378mW，平滑海面的首次反射功率为 0.2832mW。粗糙海面的首次反射功率是平滑海面的 0.6469 倍。"
+  },
+  {
+    "question": "论文中为了研究多山地形的传播损耗，具体使用了什么数学方法来解决山脉的衍射问题？",
+    "ground_truth": "论文使用了 Epstein-Peterson 方法来研究典型的双刃峰衍射问题（double-edged peak diffraction problem）。"
+  },
+
+  {
+    "question": "论文在研究海上船只接收器时，引入了什么模型来计算最长的通信时间？",
+    "ground_truth": "论文引入了船舶摇晃模型（ship sway model），通过计算船舶在信号覆盖区域内的最大航行时间，从而得出最长的通信时间。"
+  },
+
+
+  {
+    "question": "在 A77845 论文建立的 MHPM 模型中，无线电波传播时的能量衰减主要由哪几个部分的损耗决定？",
+    "ground_truth": "能量衰减主要由 D 层电离层的能量衰减（attenuation of energy in the D layer ionosphere）、自由空间路径损耗（free-space path loss）以及在地面或海面反射时的能量损耗（energy loss while reflecting off the ground or sea surface）共同决定。"
+  },
+  {
+    "question": "根据 A86103 论文对多跳高频无线电的模拟分析，当信噪比（SNR）衰减到 10 dB 时，推算出的最大跳数（hops）是多少？",
+    "ground_truth": "当信噪比衰减到 10 dB 时，推算出的无线电最大跳数应当是 6 次。"
+  },
+  {
+    "question": "在 A88255 论文中，作者使用了什么特定的谱模型来模拟与风速相关的海浪分布，并以此计算粗糙表面的修正因子？",
+    "ground_truth": "作者使用了 P-M 谱（P-M spectrum）来模拟海浪的分布，并结合有限元分析计算粗糙表面的修正因子 p。"
+  },
+  {
+    "question": "B73410 论文为了取代纯粹基于人口数量的预测模型，引入了什么核心数学矩阵来描述不同语言的母语者和非母语者之间的转换动态？",
+    "ground_truth": "论文引入了非均匀转移矩阵（Inhomogeneous Transition Matrix）来描述不同语言的母语者和非母语者之间的动态转换。"
+  },
+  {
+    "question": "在 B74316 论文的主成分分析（PCA）中，影响语言使用者数量的 10 个指标最终被降维归纳为了哪四个主要成分（primary components）？",
+    "ground_truth": "这 10 个指标被归纳为四个主要成分：经济发展水平（level of economic development）、社会平等水平（level of social equality）、国家福利水平（level of national welfare）和文化交流（cultural exchanges）。"
+  },
+  {
+    "question": "根据 B77238 论文建立的位置决策模型，考虑到短期的商业利益，论文明确建议将新的国际办公室设立在哪些国家的首都？",
+    "ground_truth": "论文建议为了短期利益，应将新办公室设立在尼日利亚（Nigeria）、印度（India）、德国（Germany）、意大利（Italy）、巴西（Brazil）和澳大利亚（Australia）的首都。"
+  }
+
+]

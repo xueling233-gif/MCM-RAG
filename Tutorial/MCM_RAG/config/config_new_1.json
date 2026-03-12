@@ -1,0 +1,37 @@
+{
+    "data_processor": {
+        "type": "MarkerProcessor",
+        "params": {}
+    },
+    "embedder": {
+        "type": "HuggingFaceEmbedder",
+        "params": {
+            "model_name": "BAAI/bge-m3",
+            "device": "cuda",
+            "normalize_embeddings": true
+        }
+    },
+    "indexer": {
+        "type": "ParentDocumentRetriever",
+        "params": {
+            "child_chunk_size": 200,
+            "parent_chunk_size": 1000
+        }
+    },
+    "retriever": {
+        "type": "HybridRerankRetriever",
+        "params": {
+            "top_k": 5,
+            "rerank_model": "BAAI/bge-reranker-v2-m3"
+        }
+    },
+    "generator": {
+        "type": "DeepseekAPIGenerator",
+        "params": {
+             "model_name": "DeepSeek-R1-0528-Qwen3-8B",
+             "api_base": "",
+             "temperature": 0.1,
+             "max_tokens": 4096
+        }
+    }
+}
